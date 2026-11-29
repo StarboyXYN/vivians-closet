@@ -107,7 +107,7 @@ img {
 }
 code {
 	padding: 2px 5px;
-	background-color: rgb(var(--black));
+	background-color: rgb(var(--accent-dark));
 	border-radius: 2px;
 }
 pre {
